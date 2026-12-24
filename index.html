@@ -329,6 +329,175 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
 .wpp:hover{transform:scale(1.08)}
 .wpp svg{width:32px;height:32px;color:#fff}
 
+
+/* ===== seções de módulos ===== */
+.mod{padding:120px 0;overflow:hidden}
+.mod .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.mod.inv .wrap>.visual{order:-1}
+.mod .wrap>*{min-width:0}
+.pingo-app{width:100%}
+.lista-ok{list-style:none;display:grid;gap:12px;margin:28px 0 0}
+.lista-ok li{display:flex;gap:12px;align-items:flex-start;color:var(--texto);font-size:1rem}
+.escuro .lista-ok li{color:#CBD5E1}
+.lista-ok li::before{content:"";flex:0 0 22px;height:22px;border-radius:7px;margin-top:2px;background:var(--c,var(--verde)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
+.lista-ok b{color:var(--preto);font-weight:700}
+.escuro .lista-ok b{color:#fff}
+.tela-mock{background:var(--noite);color:#fff;border-radius:26px;padding:22px;box-shadow:0 40px 80px rgba(11,18,32,.25);border:1px solid rgba(255,255,255,.06);position:relative}
+.escuro .tela-mock{background:var(--noite2);box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.tm-tit{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;font-weight:700;font-size:.95rem}
+.tm-tit small{font-weight:500;color:var(--cinza-claro);font-size:.75rem}
+.chipz{display:flex;gap:6px;flex-wrap:wrap}
+.chipz span{font-size:.7rem;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.07);color:#CBD5E1}
+
+/* Pingo Pro */
+.pingo-sec{background:radial-gradient(900px 600px at 20% 30%,rgba(0,174,239,.18),transparent 60%),radial-gradient(700px 500px at 90% 80%,rgba(236,0,140,.14),transparent 60%),#070C17}
+.pingo-sec .wrap{grid-template-columns:1.05fr 1fr}
+.pingo-heroi{display:flex;align-items:center;gap:18px;margin-bottom:8px}
+.pingo-heroi img{width:110px;height:110px;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.5));animation:flutuar 4s ease-in-out infinite}
+@keyframes flutuar{50%{transform:translateY(-10px) rotate(-3deg)}}
+.pg-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.pg-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:16px}
+.pg-card i{font-style:normal;font-size:1.3rem}
+.pg-card h4{font-size:.98rem;margin:6px 0 4px}
+.pg-card p{font-size:.85rem;color:var(--cinza-claro);line-height:1.5}
+.pingo-app{max-width:430px;margin:0 auto;background:#0f172a;border:1px solid #334155;border-radius:28px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.pa-top{padding:16px 18px 14px;background:linear-gradient(135deg,rgba(29,78,216,.35),rgba(192,38,211,.15),rgba(251,191,36,.1));border-bottom:1px solid #1e293b;display:flex;gap:10px;align-items:flex-start}
+.pa-top img{width:70px;height:70px;object-fit:contain;margin:-6px 0 -8px -6px}
+.pa-top strong{display:block;font-weight:900;font-size:1.05rem}
+.pa-top small{color:#cbd5e1;font-size:.78rem}
+.pa-balao{margin-top:8px;background:#fff;color:#1e293b;border-radius:14px 14px 14px 4px;padding:8px 12px;font-size:.8rem;font-weight:500;min-height:36px}
+.pa-abas{display:flex;gap:4px;padding:8px;border-bottom:1px solid #1e293b;overflow-x:auto}
+.pa-abas button{flex:1;white-space:nowrap;border:0;background:transparent;color:#94a3b8;font:600 .76rem 'Poppins',sans-serif;padding:8px 6px;border-radius:10px;cursor:pointer;transition:background .3s,color .3s}
+.pa-abas button.on{background:#1e293b;color:#fff}
+.pa-corpo{padding:12px;min-height:270px;position:relative}
+.pa-painel{display:none;gap:8px;flex-direction:column}
+.pa-painel.on{display:flex;animation:entraP .5s var(--suave)}
+@keyframes entraP{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.pa-item{background:#1e293b;border-radius:14px;padding:10px 12px;font-size:.8rem;color:#e2e8f0;border-left:3px solid var(--c)}
+.pa-item small{display:block;color:#94a3b8;font-size:.72rem;margin-top:2px}
+.pa-item b{font-weight:700}
+.pa-perg{align-self:flex-end;background:rgba(8,145,178,.3);border-radius:14px 14px 4px 14px;padding:8px 12px;font-size:.8rem;max-width:85%}
+.pa-resp{display:flex;gap:6px;align-items:flex-start}
+.pa-resp img{width:30px;height:30px;object-fit:contain}
+.pa-resp div{background:#1e293b;border-radius:4px 14px 14px 14px;padding:9px 12px;font-size:.8rem;color:#e2e8f0}
+.pa-resp ol{margin:4px 0 0 16px}
+.pa-btn{display:inline-block;margin-top:8px;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(34,197,94,.15);color:#86efac}
+.mic{display:flex;align-items:center;gap:10px;margin-top:6px;background:#0b1220;border:1px solid #334155;border-radius:999px;padding:6px 6px 6px 14px;font-size:.78rem;color:#64748b}
+.mic span{margin-left:auto;width:32px;height:32px;border-radius:50%;background:#0891b2;display:grid;place-items:center;color:#fff;position:relative}
+.mic span::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #22d3ee;animation:anelMic 1.4s infinite}
+@keyframes anelMic{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+.nota{display:flex;align-items:center;gap:14px}
+.nota .arco{width:86px;height:86px;border-radius:50%;background:conic-gradient(#22c55e calc(var(--n)*1%),#1e293b 0);display:grid;place-items:center;transition:--n 1.5s}
+.nota .arco b{width:68px;height:68px;border-radius:50%;background:#0f172a;display:grid;place-items:center;font-size:1.4rem;font-weight:900}
+
+/* PCP */
+.setores{display:grid;gap:10px}
+.setor{display:grid;grid-template-columns:110px 1fr 64px;gap:10px;align-items:center;font-size:.8rem}
+.setor .bar{height:12px;border-radius:6px;background:#1e293b;overflow:hidden}
+.setor .bar i{display:block;height:100%;border-radius:6px;background:var(--c);width:0;transition:width 1.4s var(--suave)}
+.vis .setor .bar i{width:var(--w)}
+.setor small{color:var(--cinza-claro);text-align:right}
+.prev-real{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.prev-real div{background:var(--noite2);border-radius:14px;padding:10px 12px;font-size:.72rem;color:var(--cinza-claro)}
+.escuro .prev-real div{background:var(--noite)}
+.prev-real b{display:block;color:#fff;font-size:1.1rem}
+
+/* Impressão 3D */
+.cubo-cena{position:relative;height:230px;display:grid;place-items:center;perspective:700px}
+.cubo{width:110px;height:110px;position:relative;transform-style:preserve-3d;animation:girar3d 9s linear infinite}
+.cubo div{position:absolute;inset:0;border-radius:14px;border:2px solid rgba(255,255,255,.25)}
+.cubo .f1{transform:translateZ(55px);background:rgba(0,174,239,.55)}
+.cubo .f2{transform:rotateY(180deg) translateZ(55px);background:rgba(0,174,239,.35)}
+.cubo .f3{transform:rotateY(90deg) translateZ(55px);background:rgba(236,0,140,.5)}
+.cubo .f4{transform:rotateY(-90deg) translateZ(55px);background:rgba(236,0,140,.35)}
+.cubo .f5{transform:rotateX(90deg) translateZ(55px);background:rgba(255,209,0,.55)}
+.cubo .f6{transform:rotateX(-90deg) translateZ(55px);background:rgba(255,209,0,.3)}
+@keyframes girar3d{from{transform:rotateX(-22deg) rotateY(0)}to{transform:rotateX(-22deg) rotateY(360deg)}}
+.bico{position:absolute;top:18px;left:50%;width:46px;height:26px;margin-left:-23px;border-radius:6px;background:#64748b;animation:bico 2.2s ease-in-out infinite}
+.bico::after{content:"";position:absolute;left:50%;bottom:-10px;margin-left:-5px;border:5px solid transparent;border-top:8px solid #f59e0b}
+@keyframes bico{50%{transform:translateX(60px)}}
+.calc3d{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.calc3d div{background:var(--noite);border-radius:12px;padding:9px 12px;font-size:.72rem;color:var(--cinza-claro)}
+.calc3d b{display:block;color:#fff;font-size:.95rem}
+.calc3d .lucro{grid-column:1/-1;background:rgba(31,166,55,.15);color:#86efac}
+.calc3d .lucro b{color:#4ade80;font-size:1.3rem}
+
+/* Financeiro */
+.fin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fin-box{background:var(--noite2);border-radius:16px;padding:14px}
+.fin-box small{color:var(--cinza-claro);font-size:.72rem}
+.fin-box b{display:block;font-size:1.2rem;font-weight:800}
+.dre{display:flex;align-items:flex-end;gap:8px;height:110px;margin-top:10px}
+.dre div{flex:1;display:flex;gap:3px;align-items:flex-end;height:100%}
+.dre i{flex:1;border-radius:4px 4px 0 0;height:0;transition:height 1.2s var(--suave)}
+.vis .dre i{height:var(--h)}
+.dre i:nth-child(1){background:var(--ciano)}.dre i:nth-child(2){background:var(--magenta)}.dre i:nth-child(3){background:#4ade80}
+.equilibrio{grid-column:1/-1}
+.eq-barra{position:relative;height:14px;border-radius:7px;background:#1e293b;margin-top:10px;overflow:hidden}
+.eq-barra i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:7px;background:linear-gradient(90deg,var(--amarelo),#4ade80);transition:width 1.6s var(--suave)}
+.vis .eq-barra i{width:78%}
+.eq-barra em{position:absolute;top:-2px;bottom:-2px;left:62%;width:2px;background:#fff}
+.eq-leg{display:flex;justify-content:space-between;font-size:.7rem;color:var(--cinza-claro);margin-top:6px}
+
+/* Estoque */
+.est-tab{width:100%;border-collapse:collapse;font-size:.78rem}
+.est-tab th{color:var(--cinza-claro);font-weight:600;text-align:left;padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.08)}
+.est-tab td{padding:8px 4px;border-bottom:1px solid rgba(255,255,255,.05);color:#e2e8f0}
+.est-tab .alerta{color:#fca5a5;font-weight:700}
+.consumo{margin-top:14px;background:rgba(0,174,239,.1);border:1px solid rgba(0,174,239,.25);border-radius:14px;padding:12px;font-size:.8rem;color:#cbd5e1}
+.consumo b{color:#5ed0ff}
+
+/* Relatórios */
+.rel-abas{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.rel-abas span{font-size:.72rem;font-weight:600;padding:5px 11px;border-radius:999px;background:#1e293b;color:#cbd5e1}
+.rel-abas span.on{background:var(--ciano);color:#fff}
+.linha-graf{width:100%;height:130px}
+.linha-graf path{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2s var(--suave)}
+.vis .linha-graf path{stroke-dashoffset:0}
+.grades{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:12px}
+.grades div{background:#1e293b;border-radius:8px;text-align:center;padding:6px 0;font-size:.68rem;color:var(--cinza-claro)}
+.grades b{display:block;color:#fff;font-size:.85rem}
+
+/* Comercial */
+.wpp-mock{background:#0b141a;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+.wpp-top{background:#1f2c34;padding:12px 14px;display:flex;align-items:center;gap:10px;font-size:.85rem;font-weight:600}
+.wpp-top i{width:32px;height:32px;border-radius:50%;background:var(--magenta);display:grid;place-items:center;font-style:normal;font-size:.75rem}
+.wpp-top em{margin-left:auto;font-style:normal;font-size:.68rem;padding:3px 9px;border-radius:999px;background:rgba(0,174,239,.2);color:#5ed0ff}
+.wpp-corpo{padding:14px;display:flex;flex-direction:column;gap:8px;font-size:.8rem}
+.bolha{max-width:80%;padding:8px 11px;border-radius:10px;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.vis .bolha{opacity:1;transform:none}
+.bolha.ela{background:#202c33;color:#e9edef;align-self:flex-start;border-top-left-radius:2px}
+.bolha.eu{background:#005c4b;color:#e9edef;align-self:flex-end;border-top-right-radius:2px}
+.bolha.ia{background:rgba(0,174,239,.12);border:1px dashed rgba(0,174,239,.5);color:#bae6fd;align-self:flex-end}
+.vis .bolha:nth-child(2){transition-delay:.4s}.vis .bolha:nth-child(3){transition-delay:.9s}.vis .bolha:nth-child(4){transition-delay:1.4s}
+.funil{display:grid;gap:6px;margin-top:14px}
+.funil div{height:26px;border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:.72rem;font-weight:600;color:#fff;margin:0 auto;transition:width 1.2s var(--suave);width:30%}
+.vis .funil div{width:var(--w)}
+
+/* mais módulos */
+.mais{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:52px}
+.mais div{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:20px;transition:transform .5s var(--suave),box-shadow .5s}
+.mais div:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(11,18,32,.08)}
+.mais i{font-style:normal;font-size:1.5rem}
+.mais h3{font-size:1rem;font-weight:700;margin:8px 0 4px}
+.mais p{font-size:.86rem;color:var(--texto);line-height:1.5}
+
+@media (max-width:980px){
+  .mod{padding:90px 0}
+  .mod .wrap,.pingo-sec .wrap{grid-template-columns:1fr;gap:40px}
+  .mod.inv .wrap>.visual{order:0}
+  .mais{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .mod{padding:72px 0}
+  .pg-cards{grid-template-columns:1fr}
+  .mais{grid-template-columns:1fr}
+  .tela-mock{padding:16px;border-radius:20px}
+  .setor{grid-template-columns:86px 1fr 52px;font-size:.72rem}
+  .fin-grid{grid-template-columns:1fr}
+  .pingo-heroi img{width:84px;height:84px}
+}
+
 @media (max-width:980px){
   section{padding:88px 0}
   .hero{padding:110px 0 80px}
@@ -385,7 +554,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
   <div class="wrap">
     <a class="marca" href="#" aria-label="Gráfica Pró — início"><img src="/assets/logo-horizontal-negativa.svg" alt="Gráfica Pró" width="145" height="42"/></a>
     <nav aria-label="Seções">
-      <a href="#video">Pingo Pro</a><a href="#novidades">Novidades</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a><a href="#contato">Contato</a>
+      <a href="#pingo">Pingo Pro</a><a href="#novidades">Novidades</a><a href="#pcp">Produção</a><a href="#financeiro">Financeiro</a><a href="#planos">Planos</a><a href="#contato">Contato</a>
     </nav>
     <a class="btn btn-verde" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?phone=5593984093797&text=Ol%C3%A1%2C%20quero%20ser%20cliente%20Gr%C3%A1fica%20Pr%C3%B3.%20Pode%20me%20passar%20os%20planos%3F">Falar no WhatsApp</a>
   </div>
@@ -395,7 +564,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
 <section class="hero escuro">
   <div class="wrap">
     <div>
-      <a class="selo-novo entra" href="#novidades"><b>NOVO</b>Orçamento com IA, moldes e catálogo →</a>
+      <a class="selo-novo entra" href="#novidades"><b>NOVO</b>Orçamento com IA, impressão 3D e PCP →</a>
       <h1><span class="p"><span>Gestão</span></span> <span class="p"><span style="transition-delay:.08s">que</span></span> <span class="p"><span style="transition-delay:.16s">imprime</span></span> <span class="p"><span class="grad" style="transition-delay:.24s">resultado.</span></span></h1>
       <p class="sub entra" style="transition-delay:.45s">O sistema feito por quem é do ramo: orçamentos, produção, malharia, financeiro e WhatsApp num lugar só — do pedido à entrega.</p>
       <div class="acoes entra" style="transition-delay:.6s">
@@ -434,8 +603,8 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
 </section>
 
 <div class="faixa" aria-hidden="true"><div class="trilho">
-  <span>Orçamento com IA</span><span>Moldes e encaixe</span><span>Catálogo em PDF</span><span>Vetorização de logo</span><span>Produção no Kanban</span><span>Aprovação de arte</span><span>WhatsApp integrado</span><span>Financeiro e comissões</span>
-  <span>Orçamento com IA</span><span>Moldes e encaixe</span><span>Catálogo em PDF</span><span>Vetorização de logo</span><span>Produção no Kanban</span><span>Aprovação de arte</span><span>WhatsApp integrado</span><span>Financeiro e comissões</span>
+  <span>Orçamento com IA</span><span>Impressão 3D</span><span>PCP</span><span>Pingo Pro</span><span>Moldes e encaixe</span><span>Catálogo online</span><span>Financeiro e DRE</span><span>Estoque e compras</span>
+  <span>Orçamento com IA</span><span>Impressão 3D</span><span>PCP</span><span>Pingo Pro</span><span>Moldes e encaixe</span><span>Catálogo online</span><span>Financeiro e DRE</span><span>Estoque e compras</span>
 </div></div>
 
 <section id="video" class="escuro video-sec">
@@ -476,12 +645,12 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
     <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <p class="olho rv" style="--d:1">Novidades</p>
     <h2 class="rv" style="--d:2">O que levava uma tarde, <span class="grad">agora leva segundos.</span></h2>
-    <p class="sub rv" style="--d:3">Quatro recursos novos, já inclusos em todos os planos.</p>
+    <p class="sub rv" style="--d:3">Recursos novos, já inclusos em todos os planos. E tem também o <a href="#impressao-3d" style="color:#5ed0ff">orçamento de impressão 3D</a>.</p>
     <div class="nov-grade">
       <article class="nov rv" style="--c:var(--ciano)">
         <span class="rot">Orçamento com IA</span>
         <h3>Cola a lista do WhatsApp. A IA monta a grade.</h3>
-        <p>O cliente manda tudo misturado. O sistema separa por tamanho, adulto, feminino e infantil, e já calcula o preço.</p>
+        <p>O cliente manda tudo misturado. A IA separa as peças e a grade (adulto, feminino e infantil) e busca os preços nas tabelas da sua empresa. Você confere e salva.</p>
         <div class="demo">
           <div class="chat">
             <span class="msg">"2 P, 5 M, 3 G feminino, 4 GG e 2 infantil 10"</span>
@@ -502,7 +671,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
       <article class="nov rv" style="--c:#E0A800">
         <span class="rot">Catálogo em PDF</span>
         <h3>Seu catálogo com logo e CNPJ, num clique.</h3>
-        <p>Cadastre os produtos uma vez e gere um catálogo bonito para mandar ao cliente pelo WhatsApp.</p>
+        <p>Cadastre os produtos uma vez e gere o catálogo em PDF ou online, com QR Code, para o cliente montar o pedido.</p>
         <div class="demo">
           <div class="paginas">
             <div class="pag"><i class="cab"></i><i class="foto"></i><i class="lin"></i></div>
@@ -514,7 +683,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
       <article class="nov rv" style="--c:var(--verde);--d:1">
         <span class="rot">Vetorização</span>
         <h3>Logo borrado vira vetor em segundos.</h3>
-        <p>O cliente mandou a logo em foto de celular? Transforme em vetor limpo, pronto para estampar e imprimir.</p>
+        <p>O cliente mandou a logo em foto de celular? Transforme em vetor limpo, pronto para estampar e imprimir, sem custo extra.</p>
         <div class="demo">
           <div class="vetor">
             <div class="q borrado"><svg viewBox="0 0 100 100"><use href="#i-escudo"/></svg></div>
@@ -523,6 +692,54 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
           </div>
         </div>
       </article>
+    </div>
+  </div>
+</section>
+
+
+<section id="pingo" class="mod pingo-sec escuro">
+  <div class="wrap">
+    <div>
+      <div class="pingo-heroi rv"><img src="https://app.graficaprosistema.com.br/pingo/pingo_anim.webp" alt="Pingo Pro, o mascote do Gráfica Pró" width="110" height="110" loading="lazy" onerror="this.style.display='none'"/><div><p class="olho" style="margin:0">Pingo Pro</p><h2 style="font-size:clamp(1.9rem,4vw,3rem)">Seu gestor <span class="grad">dentro do sistema.</span></h2></div></div>
+      <p class="sub rv" style="--d:1">Todo dia o Pingo Pro olha a sua empresa inteira e avisa o que precisa de atenção, onde dá para vender mais e o que mudou. E se alguém da equipe tiver dúvida, é só perguntar falando.</p>
+      <div class="pg-cards">
+        <div class="pg-card rv" style="--d:2"><i>🔴</i><h4>Resolver</h4><p>Urgências e pendências do dia: orçamento parado, OS atrasada, conta vencida, estoque acabando.</p></div>
+        <div class="pg-card rv" style="--d:3"><i>💰</i><h4>Oportunidades</h4><p>Chances de vender mais: cliente sumido, recompra, orçamento esperando um empurrão.</p></div>
+        <div class="pg-card rv" style="--d:4"><i>👀</i><h4>Aconteceu</h4><p>Exclusões e cancelamentos dos últimos dias. Só o dono vê.</p></div>
+        <div class="pg-card rv" style="--d:5"><i>🎙️</i><h4>Como faço?</h4><p>Pergunte falando ou digitando. Ele explica o passo a passo, lê a resposta em voz alta e te leva até a tela.</p></div>
+      </div>
+      <ul class="lista-ok rv" style="--d:6">
+        <li style="--c:var(--ciano)"><span><b>Relatório do Pingo:</b> uma nota de 0 a 100 para a saúde da empresa, área por área, com o que arrumar primeiro.</span></li>
+      </ul>
+    </div>
+    <div class="visual rv rv-zoom">
+      <div class="pingo-app" id="pingoApp" aria-hidden="true">
+        <div class="pa-top"><img src="https://app.graficaprosistema.com.br/pingo/pingo_parado.png" alt="" onerror="this.style.display='none'"/><div style="flex:1"><strong>Pingo Pro</strong><small>seu gestor dentro do Gráfica Pró</small><div class="pa-balao" id="paBalao">Deixa eu olhar a empresa…</div></div></div>
+        <div class="pa-abas"><button class="on">Resolver</button><button>Oportunidades</button><button>Aconteceu</button><button>Como faço?</button></div>
+        <div class="pa-corpo">
+          <div class="pa-painel on">
+            <div class="pa-item" style="--c:#ef4444"><b>3 OS atrasadas</b><small>A mais antiga venceu ontem · Time Unidos FC</small></div>
+            <div class="pa-item" style="--c:#ef4444"><b>2 contas a receber vencidas</b><small>R$ 1.240,00 em aberto</small></div>
+            <div class="pa-item" style="--c:#fbbf24"><b>Lona 440 g abaixo do mínimo</b><small>Sugestão de compra: 3 rolos</small></div>
+            <div class="pa-item" style="--c:#fbbf24"><b>5 orçamentos sem resposta há 3 dias</b><small>Resolver agora →</small></div>
+          </div>
+          <div class="pa-painel">
+            <div class="pa-item" style="--c:#22d3ee"><b>Academia Força Total não compra há 60 dias</b><small>Costumava pedir uniformes a cada 2 meses</small></div>
+            <div class="pa-item" style="--c:#22d3ee"><b>Orçamento de R$ 3.800 aprovado sem OS</b><small>Transformar em OS →</small></div>
+            <div class="pa-item" style="--c:#22d3ee"><b>Dia parado?</b><small>Aproveite para postar um trabalho no Instagram e chamar clientes.</small></div>
+          </div>
+          <div class="pa-painel">
+            <div class="pa-item" style="--c:#94a3b8"><b>Venda VND-00412 cancelada</b><small>por Carla · ontem, 17:42</small></div>
+            <div class="pa-item" style="--c:#94a3b8"><b>Pagamento de R$ 150 excluído</b><small>por Marcos · hoje, 09:10</small></div>
+            <div class="pa-item" style="--c:#94a3b8"><small>Exclusões e cancelamentos dos últimos 3 dias. Só o administrador vê.</small></div>
+          </div>
+          <div class="pa-painel">
+            <div class="pa-perg">Como gero a venda de um orçamento aprovado?</div>
+            <div class="pa-resp"><img src="https://app.graficaprosistema.com.br/pingo/pingo_parado.png" alt="" onerror="this.style.display='none'"/><div>É rapidinho:<ol><li>Abra o orçamento aprovado</li><li>Clique em "Gerar venda"</li><li>Confira as parcelas e salve</li></ol><span class="pa-btn">Ir para Orçamentos →</span></div></div>
+            <div class="mic">Digite ou toque no microfone<span>🎙</span></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -579,6 +796,210 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
   </div>
 </section>
 
+
+<section id="pcp" class="mod">
+  <div class="wrap">
+    <div>
+      <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="olho rv" style="--d:1">PCP · Produção industrial</p>
+      <h2 class="rv" style="--d:2">Saiba o prazo de verdade antes de prometer ao cliente.</h2>
+      <p class="sub rv" style="--d:3">Planejamento e controle da produção feito para gráfica e malharia: cada pedido entra na fila dos setores certos, e o sistema calcula quando fica pronto pela capacidade da sua equipe.</p>
+      <ul class="lista-ok">
+        <li class="rv" style="--c:var(--ciano);--d:4"><span><b>Roteiro de produção</b> por produto, categoria ou peça da malharia: impressão, corte, costura, acabamento.</span></li>
+        <li class="rv" style="--c:var(--magenta);--d:5"><span><b>Fila de cada setor</b> com dias de fila, quem vai fazer e etapas abertas.</span></li>
+        <li class="rv" style="--c:#C9A400;--d:6"><span><b>Tempo apontado</b> por etapa e horas por pessoa.</span></li>
+        <li class="rv" style="--c:var(--verde);--d:7"><span><b>Previsto × realizado</b> em tempo e em custo, com o custo-hora de cada setor.</span></li>
+        <li class="rv" style="--c:var(--ciano);--d:8"><span><b>Monitor de produção na TV</b>, com atrasos em vermelho e o Kanban acompanhando cada etapa.</span></li>
+      </ul>
+    </div>
+    <div class="visual rv rv-zoom">
+      <div class="tela-mock" aria-hidden="true">
+        <div class="tm-tit">Fila dos setores <small>capacidade de hoje</small></div>
+        <div class="setores">
+          <div class="setor" style="--c:var(--ciano);--w:72%"><span>Impressão</span><div class="bar"><i></i></div><small>1,4 dia</small></div>
+          <div class="setor" style="--c:var(--magenta);--w:48%"><span>Corte</span><div class="bar"><i></i></div><small>0,8 dia</small></div>
+          <div class="setor" style="--c:var(--amarelo);--w:90%"><span>Costura</span><div class="bar"><i></i></div><small>2,1 dias</small></div>
+          <div class="setor" style="--c:#4ADE80;--w:30%"><span>Acabamento</span><div class="bar"><i></i></div><small>0,5 dia</small></div>
+          <div class="setor" style="--c:#a78bfa;--w:22%"><span>Expedição</span><div class="bar"><i></i></div><small>0,3 dia</small></div>
+        </div>
+        <div class="prev-real"><div>Tempo previsto<b>38 h</b></div><div>Realizado<b>41 h</b></div><div>Custo real<b>R$ 1.312</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="impressao-3d" class="mod inv escuro" style="background:#0A101D">
+  <div class="wrap">
+    <div>
+      <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="olho rv" style="--d:1">Novo · Impressão 3D</p>
+      <h2 class="rv" style="--d:2">Orçamento de impressão 3D <span class="grad">com o lucro na tela.</span></h2>
+      <p class="sub rv" style="--d:3">Peças, chaveiros, suportes, brindes e protótipos com preço certo: o sistema soma máquina, material, acabamento e modelagem e mostra quanto você ganha em cada peça.</p>
+      <ul class="lista-ok">
+        <li class="rv" style="--c:var(--ciano);--d:4"><span><b>Horas de impressão por peça</b> e a impressora usada.</span></li>
+        <li class="rv" style="--c:var(--magenta);--d:5"><span><b>Filamento em kg e resina em litro</b>, reservados no estoque e baixados quando a OS entra em produção.</span></li>
+        <li class="rv" style="--c:#C9A400;--d:6"><span><b>Acabamento, modelagem e extras:</b> tirar suporte, lixar, pintar, ímã, embalagem.</span></li>
+        <li class="rv" style="--c:var(--verde);--d:7"><span><b>Sugestão de preço pela margem</b> ou digite o seu preço e veja o lucro na hora. Depois é só gerar a OS.</span></li>
+      </ul>
+    </div>
+    <div class="visual rv rv-zoom">
+      <div class="tela-mock" aria-hidden="true">
+        <div class="tm-tit">Orçamento 3D · Suporte de celular <small>50 peças</small></div>
+        <div class="cubo-cena"><div class="bico"></div><div class="cubo"><div class="f1"></div><div class="f2"></div><div class="f3"></div><div class="f4"></div><div class="f5"></div><div class="f6"></div></div></div>
+        <div class="calc3d">
+          <div>Impressão por peça<b>1h 40min</b></div><div>Filamento PLA<b>38 g</b></div>
+          <div>Custo por peça<b>R$ 6,80</b></div><div>Seu preço<b>R$ 18,00</b></div>
+          <div class="lucro">Lucro no pedido<b>R$ 560,00</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="financeiro" class="mod">
+  <div class="wrap">
+    <div>
+      <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="olho rv" style="--d:1">Financeiro</p>
+      <h2 class="rv" style="--d:2">O dinheiro da empresa, sem planilha e sem susto.</h2>
+      <p class="sub rv" style="--d:3">Do caixa do balcão ao lucro do mês: cada venda, pagamento e despesa entra sozinho no lugar certo.</p>
+      <ul class="lista-ok">
+        <li class="rv" style="--c:var(--ciano);--d:4"><span><b>Contas a receber e a pagar</b>, com baixa parcial, multa e juros nas vencidas. Compras, costura e folha já geram as contas.</span></li>
+        <li class="rv" style="--c:var(--magenta);--d:5"><span><b>Caixa por colaborador:</b> abertura, sangria, suprimento e fechamento conferindo o dinheiro da gaveta.</span></li>
+        <li class="rv" style="--c:#C9A400;--d:6"><span><b>DRE e fluxo de caixa</b> com projeção das próximas semanas.</span></li>
+        <li class="rv" style="--c:var(--verde);--d:7"><span><b>Meta do mês:</b> o ponto de equilíbrio diz quanto vender para pagar as contas, e a meta com lucro diz até onde ir.</span></li>
+        <li class="rv" style="--c:var(--ciano);--d:8"><span><b>Comissões automáticas</b>, pagas uma a uma ou em lote, e <b>folha de pagamento</b> com INSS, IRRF e contracheque.</span></li>
+        <li class="rv" style="--c:var(--magenta);--d:9"><span><b>Custo-hora por setor</b> para formar preço com segurança.</span></li>
+      </ul>
+    </div>
+    <div class="visual rv rv-zoom">
+      <div class="tela-mock" aria-hidden="true">
+        <div class="tm-tit">Financeiro · novembro <small>▲ 12% vs outubro</small></div>
+        <div class="fin-grid">
+          <div class="fin-box"><small>Recebido no mês</small><b style="color:#4ADE80">R$ 48.920</b></div>
+          <div class="fin-box"><small>A receber</small><b>R$ 23.480</b></div>
+          <div class="fin-box"><small>DRE: receita · despesa · lucro</small>
+            <div class="dre"><div><i style="--h:60%"></i><i style="--h:42%"></i><i style="--h:18%"></i></div><div><i style="--h:72%"></i><i style="--h:46%"></i><i style="--h:26%"></i></div><div><i style="--h:88%"></i><i style="--h:50%"></i><i style="--h:38%"></i></div></div>
+          </div>
+          <div class="fin-box"><small>Caixa · Carla</small><b>R$ 1.860</b><small>Dinheiro na gaveta: R$ 420</small></div>
+          <div class="fin-box equilibrio"><small>Meta do mês</small>
+            <div class="eq-barra"><i></i><em></em></div>
+            <div class="eq-leg"><span>Ponto de equilíbrio: R$ 38.000</span><span>Meta com lucro: R$ 60.000</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="estoque" class="mod inv nevoa">
+  <div class="wrap">
+    <div>
+      <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="olho rv" style="--d:1">Estoque e compras</p>
+      <h2 class="rv" style="--d:2">O material certo, na hora certa.</h2>
+      <p class="sub rv" style="--d:3">O estoque se mexe sozinho com a produção: reserva quando o pedido é aprovado, baixa quando entra em produção e devolve se cancelar.</p>
+      <ul class="lista-ok">
+        <li class="rv" style="--c:var(--ciano);--d:4"><span><b>Saldo, reservado e disponível</b> de cada material, com histórico de movimentações.</span></li>
+        <li class="rv" style="--c:var(--magenta);--d:5"><span><b>Consumo da malharia:</b> quanto tecido cada peça gasta, já com a perda.</span></li>
+        <li class="rv" style="--c:#C9A400;--d:6"><span><b>Alerta de ruptura</b> pelo consumo dos últimos 60 dias, com sugestão de compra.</span></li>
+        <li class="rv" style="--c:var(--verde);--d:7"><span><b>Compras com recebimento em etapas</b>, custo médio atualizado e conta a pagar criada sozinha.</span></li>
+        <li class="rv" style="--c:var(--ciano);--d:8"><span><b>Cotação com fornecedor por link</b>, almoxarifado de ferramentas e <b>venda de tecido</b> por metro, quilo ou rolo.</span></li>
+      </ul>
+    </div>
+    <div class="visual rv rv-zoom">
+      <div class="tela-mock" aria-hidden="true">
+        <div class="tm-tit">Estoque <small>atualizado agora</small></div>
+        <table class="est-tab">
+          <tr><th>Material</th><th>Saldo</th><th>Reservado</th><th>Disponível</th></tr>
+          <tr><td>Dry Fit branco</td><td>42 kg</td><td>7,6 kg</td><td>34,4 kg</td></tr>
+          <tr><td>Lona 440 g</td><td>18 m²</td><td>12 m²</td><td class="alerta">6 m² ⚠</td></tr>
+          <tr><td>Papel sublimático</td><td>3 rolos</td><td>1 rolo</td><td>2 rolos</td></tr>
+          <tr><td>Filamento PLA</td><td>4,2 kg</td><td>1,9 kg</td><td>2,3 kg</td></tr>
+        </table>
+        <div class="consumo">Pedido de <b>40 camisetas</b> × 0,18 kg × 5% de perda = <b>7,56 kg reservados</b> de Dry Fit</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="relatorios" class="mod escuro">
+  <div class="wrap">
+    <div>
+      <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="olho rv" style="--d:1">Relatórios e painel</p>
+      <h2 class="rv" style="--d:2">Decida olhando números, <span class="grad">não achismo.</span></h2>
+      <p class="sub rv" style="--d:3">Relatórios gerenciais por período, prontos para exportar em PDF, e um painel que compara com o período anterior.</p>
+      <ul class="lista-ok">
+        <li class="rv" style="--c:var(--ciano);--d:4"><span><b>Faturamento, DRE e inadimplência</b>, sempre pelo dinheiro que entrou de fato.</span></li>
+        <li class="rv" style="--c:var(--magenta);--d:5"><span><b>Orçamentos, produção e expedição:</b> o caminho de cada pedido até a entrega.</span></li>
+        <li class="rv" style="--c:#C9A400;--d:6"><span><b>Malharia:</b> peças por tipo e as grades mais consumidas.</span></li>
+        <li class="rv" style="--c:var(--verde);--d:7"><span><b>Comissões, estoque e vendas por vendedor</b>, com os melhores clientes do mês.</span></li>
+        <li class="rv" style="--c:var(--ciano);--d:8"><span><b>Movimentos do dia:</b> quem fez o quê, com auditoria completa.</span></li>
+      </ul>
+    </div>
+    <div class="visual rv rv-zoom">
+      <div class="tela-mock" aria-hidden="true">
+        <div class="rel-abas"><span class="on">Faturamento</span><span>DRE</span><span>Malharia</span><span>Produção</span><span>Comissões</span><span>Inadimplência</span></div>
+        <div class="tm-tit">Faturamento recebido <small>últimos 6 meses</small></div>
+        <svg class="linha-graf" viewBox="0 0 300 130" preserveAspectRatio="none"><path d="M5 110 L60 92 L115 98 L170 64 L225 52 L295 18" stroke="#00AEEF"/><path d="M5 120 L60 112 L115 104 L170 96 L225 90 L295 76" stroke="#EC008C" opacity=".8"/></svg>
+        <div class="tm-tit" style="margin:10px 0 0">Grades mais consumidas <small>malharia</small></div>
+        <div class="grades"><div>P<b>14%</b></div><div>M<b>31%</b></div><div>G<b>27%</b></div><div>GG<b>15%</b></div><div>Fem<b>9%</b></div><div>Inf<b>4%</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="comercial" class="mod inv">
+  <div class="wrap">
+    <div>
+      <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="olho rv" style="--d:1">Comercial, CRM e WhatsApp</p>
+      <h2 class="rv" style="--d:2">Nenhum cliente esquecido no WhatsApp.</h2>
+      <p class="sub rv" style="--d:3">Atendimento, funil de vendas e follow-up no mesmo lugar, para a equipe vender mais sem depender da memória.</p>
+      <ul class="lista-ok">
+        <li class="rv" style="--c:var(--verde);--d:4"><span><b>Atendimento por setor</b>, com etiquetas, transferência entre atendentes e resposta sugerida pela IA.</span></li>
+        <li class="rv" style="--c:var(--ciano);--d:5"><span><b>Orçamento com IA a partir da conversa:</b> a IA lê o pedido e busca os preços nas tabelas da empresa.</span></li>
+        <li class="rv" style="--c:var(--magenta);--d:6"><span><b>Follow-up automático</b> de orçamentos e conversas paradas, e listas de transmissão.</span></li>
+        <li class="rv" style="--c:#C9A400;--d:7"><span><b>CRM com funil</b>, leads, clientes inativos e sugestão de recompra.</span></li>
+        <li class="rv" style="--c:var(--verde);--d:8"><span><b>Catálogo online com QR Code</b>, em que o cliente monta o pedido, e orçamento por link para ele aprovar.</span></li>
+      </ul>
+    </div>
+    <div class="visual rv rv-zoom">
+      <div class="wpp-mock" aria-hidden="true">
+        <div class="wpp-top"><i>TU</i>Time Unidos FC<em>Comercial</em></div>
+        <div class="wpp-corpo">
+          <div class="bolha ela">Boa tarde! Quero 30 camisas pro time, 10 P, 12 M e 8 G, com nome e número</div>
+          <div class="bolha ia">✨ Rascunho da IA: Boa tarde! Já montei o orçamento das 30 camisas com nome e número. Te mando o PDF agora 👇</div>
+          <div class="bolha eu">📄 Orçamento ORC-00327 · R$ 1.170,00</div>
+          <div class="bolha ela">Fechado! 🙌</div>
+        </div>
+        <div style="padding:0 14px 16px">
+          <div class="funil"><div style="--w:100%;background:#0e7490">Leads · 48</div><div style="--w:78%;background:#0891b2">Orçamento · 31</div><div style="--w:56%;background:#c026d3">Negociação · 17</div><div style="--w:38%;background:#16a34a">Fechados · 12</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mais" class="nevoa">
+  <div class="wrap">
+    <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <h2 class="rv" style="--d:1">E ainda tem mais</h2>
+    <p class="sub rv" style="--d:2">Detalhes que fazem diferença no dia a dia de quem imprime, costura e instala.</p>
+    <div class="mais">
+      <div class="rv"><i>📐</i><h3>Simulador de rolo</h3><p>Encaixe banners e adesivos na lona e veja a mídia gasta, a perda e o custo real por m².</p></div>
+      <div class="rv" style="--d:1"><i>🧵</i><h3>Costureiras</h3><p>Tabela de preço por peça, pedidos por costureira e o pagamento entrando no financeiro.</p></div>
+      <div class="rv" style="--d:2"><i>🚚</i><h3>Expedição com recibo</h3><p>Remessas, entregas e recibo assinado, com histórico de cada tentativa.</p></div>
+      <div class="rv" style="--d:3"><i>📺</i><h3>Monitor na TV</h3><p>A produção inteira na TV da oficina, atualizando sozinha.</p></div>
+      <div class="rv"><i>🔐</i><h3>Permissões por ação</h3><p>Decida quem vê, edita, cancela ou exclui, tela por tela.</p></div>
+      <div class="rv" style="--d:1"><i>🧾</i><h3>Auditoria e lixeira</h3><p>Tudo o que foi feito fica registrado, e o que foi apagado pode ser conferido.</p></div>
+      <div class="rv" style="--d:2"><i>⚡</i><h3>Busca rápida</h3><p>Ctrl+K e você acha cliente, orçamento, OS ou venda pelo nome, telefone ou número.</p></div>
+      <div class="rv" style="--d:3"><i>🏢</i><h3>Filiais</h3><p>Mais de uma unidade, cada uma com os seus números.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="para-quem">
   <div class="wrap">
     <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -631,11 +1052,11 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
     <h2 class="rv" style="--d:1">Um sistema, todos os módulos</h2>
     <p class="sub rv" style="--d:2">Todos inclusos em qualquer plano, sem custo adicional.</p>
     <div class="modulos rv" style="--d:3">
-      <span class="n">Orçamento com IA</span><span class="n">Moldes e encaixe</span><span class="n">Catálogo em PDF</span><span class="n">Vetorização</span>
+      <span class="n">Orçamento com IA</span><span class="n">Impressão 3D</span><span class="n">PCP</span><span class="n">Moldes e encaixe</span><span class="n">Catálogo online</span><span class="n">Vetorização</span><span class="n">Pingo Pro</span><span class="n">Meta do mês</span>
       <span>Orçamentos</span><span>Ordens de serviço</span><span>Aprovação de arte</span><span>Produção Kanban</span>
       <span>Malharia</span><span>Clientes e CRM</span><span>Financeiro</span><span>Estoque</span>
       <span>Expedição</span><span>Caixa</span><span>Relatórios</span><span>Filiais</span>
-      <span>Marketing e WhatsApp</span><span>Tabela de custos</span>
+      <span>Marketing e WhatsApp</span><span>Tabela de custos</span><span>Compras e cotação</span><span>Almoxarifado</span><span>Venda de tecidos</span><span>Comissões</span><span>Folha de pagamento</span><span>DRE</span><span>Costureiras</span><span>Monitor TV</span><span>Precificação</span><span>Auditoria</span>
     </div>
   </div>
 </section>
@@ -727,7 +1148,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
 <footer>
   <div class="wrap">
     <img src="/assets/logo-horizontal-negativa.svg" alt="Gráfica Pró" width="194" height="56"/>
-    <nav aria-label="Rodapé"><a href="#novidades">Novidades</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a><a href="#contato">Contato</a><a href="https://app.graficaprosistema.com.br">Acessar o sistema</a></nav>
+    <nav aria-label="Rodapé"><a href="#novidades">Novidades</a><a href="#pingo">Pingo Pro</a><a href="#pcp">Produção</a><a href="#financeiro">Financeiro</a><a href="#planos">Planos</a><a href="#contato">Contato</a><a href="https://app.graficaprosistema.com.br">Acessar o sistema</a></nav>
     <p class="direitos">© 2026 Gráfica Pró · Gestão para gráficas, malharias e comunicação visual</p>
   </div>
 </footer>
@@ -841,6 +1262,21 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
   window.addEventListener('scroll', pede, { passive: true });
   window.addEventListener('resize', pede);
   quadro();
+
+
+  // Pingo Pro: abas trocam sozinhas quando o painel está na tela
+  (function(){
+    var app = document.getElementById('pingoApp'); if (!app) return;
+    var abas = app.querySelectorAll('.pa-abas button'), pains = app.querySelectorAll('.pa-painel'), balao = document.getElementById('paBalao');
+    var falas = ['Bora ver o que tem para resolver hoje?','Achei chances de vender mais! 💰','Olha o que mudou nos últimos dias.','Pergunta do seu jeito, eu te ajudo. 💧'];
+    var k = 0, timer = null;
+    function mostra(i){ k = i; abas.forEach(function(b,j){ b.classList.toggle('on', j===i); }); pains.forEach(function(p,j){ p.classList.toggle('on', j===i); }); balao.textContent = falas[i]; }
+    abas.forEach(function(b,i){ b.addEventListener('click', function(){ mostra(i); clearInterval(timer); timer = setInterval(function(){ mostra((k+1)%4); }, 4200); }); });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(e){
+      if (e[0].isIntersecting){ if (!timer){ setTimeout(function(){ mostra(0); }, 900); timer = setInterval(function(){ mostra((k+1)%4); }, 4200); } }
+      else { clearInterval(timer); timer = null; }
+    }, { threshold: .3 }).observe(app);
+  })();
 
   // vídeo: botão de play próprio, depois controles nativos
   var video = $('#video-pingo'), tela = $('#tela');
