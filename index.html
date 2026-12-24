@@ -213,7 +213,7 @@ section{padding:110px 0;position:relative}
 
 /* história fixa: do pedido à entrega */
 .historia{height:420vh;padding:0;background:var(--nevoa)}
-.historia .fixo{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
+.historia .fixo{position:-webkit-sticky;position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
 .historia .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center;width:100%}
 .etapas{position:relative;margin-top:30px;min-height:210px}
 .etapa{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(30px);transition:opacity .6s var(--suave),transform .6s var(--suave);pointer-events:none}
@@ -556,6 +556,19 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
   .monitor{padding:14px;border-radius:20px}
   .cena{inset:44px 14px 14px}
   .desce{display:none}
+}
+
+/* compatibilidade com iPhones/Android mais antigos */
+@supports not (inset:0){
+  .lamina,.leque .lamina,.play,.celular-area .halo{top:0;right:0;bottom:0;left:0}
+  .celular-area .halo{top:8%;right:10%;bottom:8%;left:10%}
+  .cena{top:52px;right:18px;bottom:18px;left:18px}
+  .etapa{top:0;left:0;right:0}
+}
+@supports not (aspect-ratio:1/1){
+  .celular{height:calc(min(330px,78vw) * 2.133)}
+  .monitor{height:420px}
+  .vetor .q{height:120px}
 }
 </style>
 </head>
