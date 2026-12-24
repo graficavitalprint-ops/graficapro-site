@@ -330,6 +330,25 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
 .wpp svg{width:32px;height:32px;color:#fff}
 
 
+
+/* desmembramento */
+.nov.largo{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:center;min-height:0}
+.nov.largo .demo{margin:0;padding:0}
+.desm{position:relative;height:250px}
+.desm .mock-arte{position:absolute;left:0;top:10px;width:44%;height:230px;border-radius:18px;background:#fff;display:grid;place-items:center}
+.desm .mock-arte svg{width:78%}
+.desm .seta3{position:absolute;left:46%;top:50%;transform:translateY(-50%);color:#4ADE80;font-weight:800;font-size:1.6rem}
+.desm .pecas{position:absolute;right:0;top:0;width:46%;height:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.desm .pecas div{background:#fff;border-radius:14px;display:grid;place-items:center;position:relative;opacity:0;transform:translate(-120px,0) scale(.6);transition:transform 1s var(--suave),opacity .8s}
+.desm .pecas div small{position:absolute;bottom:5px;left:0;right:0;text-align:center;font-size:.62rem;color:#64748b;font-weight:600}
+.desm .pecas svg{width:60%;height:60%}
+.vis .desm .pecas div{opacity:1;transform:none}
+.vis .desm .pecas div:nth-child(2){transition-delay:.2s}.vis .desm .pecas div:nth-child(3){transition-delay:.4s}.vis .desm .pecas div:nth-child(4){transition-delay:.6s}
+.corel{display:inline-flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.corel span{font-size:.72rem;font-weight:700;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.08);color:#E2E8F0}
+@media (max-width:980px){.nov.largo{grid-template-columns:1fr}}
+@media (max-width:560px){.desm{height:210px}.desm .mock-arte{height:190px}}
+
 /* ===== seções de módulos ===== */
 .mod{padding:120px 0;overflow:hidden}
 .mod .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
@@ -564,7 +583,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
 <section class="hero escuro">
   <div class="wrap">
     <div>
-      <a class="selo-novo entra" href="#novidades"><b>NOVO</b>Orçamento com IA, impressão 3D e PCP →</a>
+      <a class="selo-novo entra" href="#novidades"><b>NOVO</b>Arte desmembrada por IA, impressão 3D e PCP →</a>
       <h1><span class="p"><span>Gestão</span></span> <span class="p"><span style="transition-delay:.08s">que</span></span> <span class="p"><span style="transition-delay:.16s">imprime</span></span> <span class="p"><span class="grad" style="transition-delay:.24s">resultado.</span></span></h1>
       <p class="sub entra" style="transition-delay:.45s">O sistema feito por quem é do ramo: orçamentos, produção, malharia, financeiro e WhatsApp num lugar só — do pedido à entrega.</p>
       <div class="acoes entra" style="transition-delay:.6s">
@@ -603,8 +622,8 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
 </section>
 
 <div class="faixa" aria-hidden="true"><div class="trilho">
-  <span>Orçamento com IA</span><span>Impressão 3D</span><span>PCP</span><span>Pingo Pro</span><span>Moldes e encaixe</span><span>Catálogo online</span><span>Financeiro e DRE</span><span>Estoque e compras</span>
-  <span>Orçamento com IA</span><span>Impressão 3D</span><span>PCP</span><span>Pingo Pro</span><span>Moldes e encaixe</span><span>Catálogo online</span><span>Financeiro e DRE</span><span>Estoque e compras</span>
+  <span>Orçamento com IA</span><span>Impressão 3D</span><span>PCP</span><span>Pingo Pro</span><span>Desmembramento por IA</span><span>Moldes e encaixe</span><span>Catálogo online</span><span>Financeiro e DRE</span><span>Estoque e compras</span>
+  <span>Orçamento com IA</span><span>Impressão 3D</span><span>PCP</span><span>Pingo Pro</span><span>Desmembramento por IA</span><span>Moldes e encaixe</span><span>Catálogo online</span><span>Financeiro e DRE</span><span>Estoque e compras</span>
 </div></div>
 
 <section id="video" class="escuro video-sec">
@@ -645,7 +664,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
     <div class="cmyk rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <p class="olho rv" style="--d:1">Novidades</p>
     <h2 class="rv" style="--d:2">O que levava uma tarde, <span class="grad">agora leva segundos.</span></h2>
-    <p class="sub rv" style="--d:3">Recursos novos, já inclusos em todos os planos. E tem também o <a href="#impressao-3d" style="color:#5ed0ff">orçamento de impressão 3D</a>.</p>
+    <p class="sub rv" style="--d:3">Recursos novos para produzir mais rápido e errar menos. E tem também o <a href="#impressao-3d" style="color:#5ed0ff">orçamento de impressão 3D</a>.</p>
     <div class="nov-grade">
       <article class="nov rv" style="--c:var(--ciano)">
         <span class="rot">Orçamento com IA</span>
@@ -689,6 +708,27 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
             <div class="q borrado"><svg viewBox="0 0 100 100"><use href="#i-escudo"/></svg></div>
             <span class="seta2">→</span>
             <div class="q nitido"><svg viewBox="0 0 100 100"><use href="#i-escudo"/></svg></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="nov largo rv" style="--c:#7c3aed">
+        <div>
+          <span class="rot">Desmembramento de arte por IA</span>
+          <h3>Manda o mockup. Recebe cada elemento separado, em vetor.</h3>
+          <p>Envie o mockup de uma camisa, flyer ou banner e a IA separa escudo, faixas, recortes, textos e números, cada um em vetor, prontos para abrir no CorelDRAW e produzir. Chega de redesenhar arte do zero.</p>
+          <div class="corel"><span>Camisas</span><span>Flyers</span><span>Banners</span><span>Pronto para o CorelDRAW</span></div>
+        </div>
+        <div class="demo">
+          <div class="desm" aria-hidden="true">
+            <div class="mock-arte"><svg viewBox="0 0 120 120"><path d="M38 14 22 22 8 40l14 12 10-8v62h56V44l10 8 14-12-14-18-16-8c-2 8-10 13-22 13S40 22 38 14z" fill="#0B3D91"/><path d="M32 60h56v10H32z" fill="#FFD100"/><path d="M32 74h56v5H32z" fill="#EC008C"/><circle cx="76" cy="44" r="8" fill="#fff"/><path d="M77 38l-5 7h4l-2 6 6-8h-4z" fill="#1FA637"/><text x="47" y="102" font-family="Poppins,Arial" font-weight="900" font-size="20" fill="#fff">10</text></svg></div>
+            <span class="seta3">→</span>
+            <div class="pecas">
+              <div><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#fff" stroke="#1FA637" stroke-width="3"/><path d="M22 8l-8 13h6l-3 11 10-15h-6z" fill="#1FA637"/></svg><small>Escudo</small></div>
+              <div><svg viewBox="0 0 40 40"><rect x="2" y="12" width="36" height="9" fill="#FFD100"/><rect x="2" y="24" width="36" height="5" fill="#EC008C"/></svg><small>Faixas</small></div>
+              <div><svg viewBox="0 0 40 40"><path d="M13 4 6 8 2 15l5 4 4-3v20h18V16l4 3 5-4-4-7-7-4c-1 3-4 5-7 5s-6-2-7-5z" fill="#0B3D91"/></svg><small>Recorte</small></div>
+              <div><svg viewBox="0 0 40 40"><text x="6" y="30" font-family="Poppins,Arial" font-weight="900" font-size="24" fill="#0B3D91">10</text></svg><small>Número</small></div>
+            </div>
           </div>
         </div>
       </article>
@@ -1052,7 +1092,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:#fff}
     <h2 class="rv" style="--d:1">Um sistema, todos os módulos</h2>
     <p class="sub rv" style="--d:2">Todos inclusos em qualquer plano, sem custo adicional.</p>
     <div class="modulos rv" style="--d:3">
-      <span class="n">Orçamento com IA</span><span class="n">Impressão 3D</span><span class="n">PCP</span><span class="n">Moldes e encaixe</span><span class="n">Catálogo online</span><span class="n">Vetorização</span><span class="n">Pingo Pro</span><span class="n">Meta do mês</span>
+      <span class="n">Orçamento com IA</span><span class="n">Impressão 3D</span><span class="n">PCP</span><span class="n">Desmembramento por IA</span><span class="n">Moldes e encaixe</span><span class="n">Catálogo online</span><span class="n">Vetorização</span><span class="n">Pingo Pro</span><span class="n">Meta do mês</span>
       <span>Orçamentos</span><span>Ordens de serviço</span><span>Aprovação de arte</span><span>Produção Kanban</span>
       <span>Malharia</span><span>Clientes e CRM</span><span>Financeiro</span><span>Estoque</span>
       <span>Expedição</span><span>Caixa</span><span>Relatórios</span><span>Filiais</span>
